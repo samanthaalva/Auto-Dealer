@@ -1,0 +1,795 @@
+@charset "UTF-8";
+/*! normalize.css v8.0.1 | MIT License | github.com/necolas/normalize.css */
+/* Document
+   ========================================================================== */
+/**
+ * 1. Correct the line height in all browsers.
+ * 2. Prevent adjustments of font size after orientation changes in iOS.
+ */
+html {
+  line-height: 1.15; /* 1 */
+  -webkit-text-size-adjust: 100%; /* 2 */
+}
+
+/* Sections
+   ========================================================================== */
+/**
+ * Remove the margin in all browsers.
+ */
+body {
+  margin: 0;
+}
+
+/**
+ * Render the `main` element consistently in IE.
+ */
+main {
+  display: block;
+}
+
+/**
+ * Correct the font size and margin on `h1` elements within `section` and
+ * `article` contexts in Chrome, Firefox, and Safari.
+ */
+h1 {
+  font-size: 2em;
+  margin: 0.67em 0;
+}
+
+/* Grouping content
+   ========================================================================== */
+/**
+ * 1. Add the correct box sizing in Firefox.
+ * 2. Show the overflow in Edge and IE.
+ */
+hr {
+  box-sizing: content-box; /* 1 */
+  height: 0; /* 1 */
+  overflow: visible; /* 2 */
+}
+
+/**
+ * 1. Correct the inheritance and scaling of font size in all browsers.
+ * 2. Correct the odd `em` font sizing in all browsers.
+ */
+pre {
+  font-family: monospace, monospace; /* 1 */
+  font-size: 1em; /* 2 */
+}
+
+/* Text-level semantics
+   ========================================================================== */
+/**
+ * Remove the gray background on active links in IE 10.
+ */
+a {
+  background-color: transparent;
+}
+
+/**
+ * 1. Remove the bottom border in Chrome 57-
+ * 2. Add the correct text decoration in Chrome, Edge, IE, Opera, and Safari.
+ */
+abbr[title] {
+  border-bottom: none; /* 1 */
+  text-decoration: underline; /* 2 */
+  text-decoration: underline dotted; /* 2 */
+}
+
+/**
+ * Add the correct font weight in Chrome, Edge, and Safari.
+ */
+b,
+strong {
+  font-weight: bolder;
+}
+
+/**
+ * 1. Correct the inheritance and scaling of font size in all browsers.
+ * 2. Correct the odd `em` font sizing in all browsers.
+ */
+code,
+kbd,
+samp {
+  font-family: monospace, monospace; /* 1 */
+  font-size: 1em; /* 2 */
+}
+
+/**
+ * Add the correct font size in all browsers.
+ */
+small {
+  font-size: 80%;
+}
+
+/**
+ * Prevent `sub` and `sup` elements from affecting the line height in
+ * all browsers.
+ */
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+/* Embedded content
+   ========================================================================== */
+/**
+ * Remove the border on images inside links in IE 10.
+ */
+img {
+  border-style: none;
+}
+
+/* Forms
+   ========================================================================== */
+/**
+ * 1. Change the font styles in all browsers.
+ * 2. Remove the margin in Firefox and Safari.
+ */
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit; /* 1 */
+  font-size: 100%; /* 1 */
+  line-height: 1.15; /* 1 */
+  margin: 0; /* 2 */
+}
+
+/**
+ * Show the overflow in IE.
+ * 1. Show the overflow in Edge.
+ */
+button,
+input { /* 1 */
+  overflow: visible;
+}
+
+/**
+ * Remove the inheritance of text transform in Edge, Firefox, and IE.
+ * 1. Remove the inheritance of text transform in Firefox.
+ */
+button,
+select { /* 1 */
+  text-transform: none;
+}
+
+/**
+ * Correct the inability to style clickable types in iOS and Safari.
+ */
+/**
+ * Remove the inner border and padding in Firefox.
+ */
+button::-moz-focus-inner,
+[type=button]::-moz-focus-inner,
+[type=reset]::-moz-focus-inner,
+[type=submit]::-moz-focus-inner {
+  border-style: none;
+  padding: 0;
+}
+
+/**
+ * Restore the focus styles unset by the previous rule.
+ */
+button:-moz-focusring,
+[type=button]:-moz-focusring,
+[type=reset]:-moz-focusring,
+[type=submit]:-moz-focusring {
+  outline: 1px dotted ButtonText;
+}
+
+/**
+ * Correct the padding in Firefox.
+ */
+fieldset {
+  padding: 0.35em 0.75em 0.625em;
+}
+
+/**
+ * 1. Correct the text wrapping in Edge and IE.
+ * 2. Correct the color inheritance from `fieldset` elements in IE.
+ * 3. Remove the padding so developers are not caught out when they zero out
+ *    `fieldset` elements in all browsers.
+ */
+legend {
+  box-sizing: border-box; /* 1 */
+  color: inherit; /* 2 */
+  display: table; /* 1 */
+  max-width: 100%; /* 1 */
+  padding: 0; /* 3 */
+  white-space: normal; /* 1 */
+}
+
+/**
+ * Add the correct vertical alignment in Chrome, Firefox, and Opera.
+ */
+progress {
+  vertical-align: baseline;
+}
+
+/**
+ * Remove the default vertical scrollbar in IE 10+.
+ */
+textarea {
+  overflow: auto;
+}
+
+/**
+ * 1. Add the correct box sizing in IE 10.
+ * 2. Remove the padding in IE 10.
+ */
+[type=checkbox],
+[type=radio] {
+  box-sizing: border-box; /* 1 */
+  padding: 0; /* 2 */
+}
+
+/**
+ * Correct the cursor style of increment and decrement buttons in Chrome.
+ */
+[type=number]::-webkit-inner-spin-button,
+[type=number]::-webkit-outer-spin-button {
+  height: auto;
+}
+
+/**
+ * 1. Correct the odd appearance in Chrome and Safari.
+ * 2. Correct the outline style in Safari.
+ */
+[type=search] {
+  outline-offset: -2px; /* 2 */
+}
+
+/**
+ * Remove the inner padding in Chrome and Safari on macOS.
+ */
+[type=search]::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+/**
+ * 1. Correct the inability to style clickable types in iOS and Safari.
+ * 2. Change font properties to `inherit` in Safari.
+ */
+::-webkit-file-upload-button {
+  -webkit-appearance: button; /* 1 */
+  font: inherit; /* 2 */
+}
+
+/* Interactive
+   ========================================================================== */
+/*
+ * Add the correct display in Edge, IE 10+, and Firefox.
+ */
+details {
+  display: block;
+}
+
+/*
+ * Add the correct display in all browsers.
+ */
+summary {
+  display: list-item;
+}
+
+/* Misc
+   ========================================================================== */
+/**
+ * Add the correct display in IE 10+.
+ */
+template {
+  display: none;
+}
+
+/**
+ * Add the correct display in IE 10.
+ */
+[hidden] {
+  display: none;
+}
+
+/* Prevent adjustments of font size after orientation changes in IE on Windows Phone and in iOS.  */
+html {
+  -webkit-text-size-adjust: 100%;
+  -ms-text-size-adjust: 100%;
+  font-family: "Lexend Peta", sans-serif;
+  background-color: black;
+}
+
+/*  Apply a natural box layout model to all elements  */
+* {
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 2rem;
+  padding: 0.5rem 16px 0.5rem 16px;
+  margin: 0;
+}
+header img {
+  padding: 0;
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* ------------------ Navigation Styling here!  ------------------*/
+#navWrapper ul.menuLinks {
+  list-style-type: none;
+  padding: 1rem 2rem;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: center;
+}
+#navWrapper ul.menuLinks li {
+  margin: 0;
+}
+#navWrapper ul.menuLinks li a {
+  display: block;
+  padding: 0.6rem 1rem;
+  text-decoration: none;
+  color: white;
+}
+#navWrapper ul.menuLinks li.active a {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+#navWrapper ul.menuLinks li a:hover {
+  text-decoration: underline 2px white;
+}
+
+#theButton::before {
+  content: "☰";
+}
+
+#theButton.open::before {
+  content: "✕";
+}
+
+#theButton {
+  border: none;
+  background: none;
+  font-size: 2rem;
+  padding: 0;
+  width: 44px;
+  height: 44px;
+  position: absolute;
+  top: 0;
+  right: 0;
+  cursor: pointer;
+  color: white;
+}
+
+#theNav {
+  /* animate open/close by transitioning the list's max-height.
+     Grid rows don't animate to/from 'auto', so we use max-height on the ul. */
+  display: block;
+}
+#theNav ul {
+  overflow: hidden;
+  max-height: 0;
+  transition: max-height 0.45s ease-out;
+}
+
+/* When open, allow the UL to expand. Use a large enough max-height as a simple CSS-only solution.
+   For exact heights (no guesswork) set the max-height in JS to the list's scrollHeight. */
+#theNav.open ul {
+  max-height: 1000px;
+}
+
+/* ------------------ Image Styling here!  ------------------*/
+.hero {
+  position: relative;
+  overflow: hidden;
+}
+.hero img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.hero h1 {
+  position: absolute;
+  margin: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.05) 100%, rgba(0, 0, 0, 0.67) 10%, rgb(0, 0, 0) 0%);
+  bottom: 0;
+  width: 100%;
+  padding: 1rem;
+  text-align: center;
+  color: white;
+  font-size: 1.3rem;
+}
+
+/* ------------------ Body Styling here!  ------------------*/
+h2 {
+  text-align: center;
+  margin: 2rem 1rem 2rem;
+  font-size: 0.7rem;
+}
+
+div.allCards {
+  padding: 0 18px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 24px 18px;
+}
+div.allCards section {
+  border: 2px solid #BCE7F2;
+  text-align: center;
+  margin: 2rem 0;
+  background-color: none;
+  padding: 1rem;
+}
+div.allCards section h2 {
+  color: white;
+  font-size: 1rem;
+  font-style: bold;
+}
+div.allCards section img {
+  width: 80px;
+  position: relative;
+}
+div.allCards section .card-icon svg {
+  width: 80px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+div.allCards section p {
+  color: white;
+}
+div.allCards section a {
+  display: block;
+  font-size: 1rem;
+  margin: 0.5rem;
+  padding: 0.5rem;
+  color: #BCE7F2;
+  text-decoration: none;
+  border: #BCE7F2 solid 2px;
+}
+div.allCards section a:hover {
+  color: #f98858;
+  border: #f98858 solid 2px;
+}
+div.allCards .allCards h2,
+div.allCards .allCards p,
+div.allCards .allCards a {
+  margin: 0;
+  padding: 1rem 16px;
+}
+
+.oil-icon, .car-icon, .brakes-icon, .tires-icon {
+  padding-top: 3rem;
+}
+
+.oil p, .car p {
+  padding-top: 5rem;
+}
+
+/* ------------------ Animation Styling here!  ------------------*/
+.tires:hover img {
+  animation: myTires 1s 3;
+}
+
+.brakes:hover img {
+  animation: myBrakes 1s 3;
+}
+
+.car-icon:hover img {
+  animation: myCar 5s 3;
+}
+
+.oil:hover img {
+  animation: myOil 1s 1;
+}
+
+@keyframes myTires {
+  0% {
+    bottom: 0px;
+    animation-timing-function: ease-out;
+  }
+  25% {
+    bottom: 15px;
+    animation-timing-function: ease-in;
+  }
+  50% {
+    bottom: 0px;
+    animation-timing-function: ease-out;
+  }
+  75% {
+    bottom: 7px;
+    animation-timing-function: ease-in;
+  }
+  100% {
+    bottom: 0px;
+    animation-timing-function: ease-out;
+  }
+}
+@keyframes myBrakes {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes myCar {
+  0% {
+    stroke: #bce7f2;
+  }
+  10% {
+    stroke: #d9f2bc;
+  }
+  20% {
+    stroke: #f8e799;
+  }
+  30% {
+    stroke: #ffc783;
+  }
+  40% {
+    stroke: #f98858;
+  }
+  50% {
+    stroke: #e15c2e;
+  }
+  60% {
+    stroke: #f98858;
+  }
+  70% {
+    stroke: #ffc783;
+  }
+  80% {
+    stroke: #f8e799;
+  }
+  90% {
+    stroke: #d9f2bc;
+  }
+  100% {
+    stroke: #bce7f2;
+  }
+}
+@keyframes myOil {
+  0% {
+    transform: scale(1);
+  }
+  25% {
+    transform: scale(1.5);
+  }
+  50% {
+    transform: scale(0.75);
+  }
+  75% {
+    transform: scale(1.25);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+.car-icon,
+.oil-icon {
+  width: 6rem;
+  height: 6rem;
+  margin: 0 auto 0.5rem;
+  color: #bce7f2;
+  display: block;
+  align-items: center;
+}
+
+/* Ensure inline coolant SVG path picks up the container color and animates */
+.car-icon svg path {
+  fill: none; /*This makes sure I have my bases covered in case things aren't working right.*/
+  stroke-width: 25px;
+}
+
+.car-icon:hover svg path {
+  animation: myCar 5s 3;
+}
+
+/* Ensure inline oil SVG scales on hover */
+.oil-icon svg {
+  display: block;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.oil-icon:hover svg {
+  animation: myOil 1s 1;
+}
+
+/* ------------------ Reviews Styling ------------------ */
+.reviewWrapper h2 {
+  color: white;
+  font-size: 1.5rem;
+}
+
+.myReviews {
+  max-width: 980px;
+  margin: 2rem auto;
+  padding: 0 18px;
+}
+
+.myReviews h2 {
+  color: white;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+#review {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.review-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 1rem;
+  border-radius: 8px;
+  min-height: 120px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.review-card h3 {
+  margin: 0 0 0.25rem 0;
+  font-size: 1rem;
+  color: #BCE7F2;
+}
+
+.rating {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.star {
+  width: 16px;
+  height: auto;
+  display: inline-block;
+}
+
+.review-card p {
+  margin-top: auto;
+  color: white;
+  font-size: 0.95rem;
+  line-height: 1.3;
+}
+
+/* ------------------ Footer Styling here!  ------------------*/
+#footerWrapper {
+  background-color: #0B0E18;
+  color: black;
+  border-top: #bce7f2 solid 2px;
+}
+
+footer {
+  color: white;
+  padding: 0.5rem 16px;
+}
+footer section.contact p {
+  font-size: 1.2rem;
+  margin: 0.5rem;
+}
+footer section.contact ion-icon {
+  color: white;
+  padding-right: 5px;
+}
+footer section.contact a {
+  color: white;
+  text-decoration: none;
+}
+footer section.social {
+  display: flex;
+  justify-content: center;
+}
+footer section.social a {
+  display: block;
+  font-size: 2rem;
+  margin: 0.5rem;
+  padding: 0.5rem;
+  color: white;
+}
+footer section.social a:hover {
+  background-color: black;
+}
+footer section.location {
+  font-size: 1.5rem;
+}
+footer p.legal {
+  padding-top: 2rem;
+  justify-content: center;
+  margin: 0;
+  font-weight: 300;
+  text-align: center;
+}
+
+@media only screen and (min-width: 35rem) {
+  /* NAVIGATION STUFF GOES HERE  */
+  /* Use the same selector specificity as the small rules so these declarations can override them */
+  /* ------------------ Header Styling here!  ------------------*/
+  header {
+    justify-content: start;
+  }
+  header img {
+    padding-bottom: 1rem;
+  }
+  /* ------------------ Nav Styling here!  ------------------*/
+  #navWrapper ul.menuLinks {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    align-items: center;
+    padding-bottom: 2rem;
+  }
+  #navWrapper ul.menuLinks li a {
+    margin: 10px 0;
+  }
+  #theButton {
+    display: none;
+  }
+  /* ------------------ Body Styling here!  ------------------*/
+  .hero h1 {
+    font-size: 2rem;
+    color: white;
+  }
+  h2 {
+    color: white;
+    font-size: 1rem;
+  }
+  /* ------------------ Footer Styling here!  ------------------*/
+  footer div {
+    display: grid;
+    grid-template-columns: auto auto;
+    align-items: center;
+  }
+}
+@media only screen and (min-width: 64rem) {
+  header, nav, main {
+    max-width: auto;
+    margin: auto;
+  }
+  /* ------------------ Nav/ Button Styling here!  ------------------*/
+  #myButton {
+    display: none;
+  }
+  ul.menuLinks li a {
+    padding: 0.4rem 1rem;
+  }
+  ul.menuLinks, ul.menuLinks.open {
+    display: flex;
+  }
+  ul.menuLinks a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+  }
+  /* ------------------ Main Styling here!  ------------------*/
+  .hero h1 {
+    font-size: 3rem;
+  }
+  h2 {
+    font-size: 1.5rem;
+  }
+  /* ------------------ Footer Styling here!  ------------------*/
+  footer div {
+    display: grid;
+    grid-template-columns: auto auto auto;
+  }
+}

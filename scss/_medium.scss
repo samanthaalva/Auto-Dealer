@@ -1,0 +1,44 @@
+/* NAVIGATION STUFF GOES HERE  */
+/* Use the same selector specificity as the small rules so these declarations can override them */
+
+/* ------------------ Header Styling here!  ------------------*/
+header {
+  justify-content: start;
+  img {
+    padding-bottom: 1rem;
+  }
+}
+
+/* ------------------ Nav Styling here!  ------------------*/
+#navWrapper ul.menuLinks {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  align-items: center;
+  padding-bottom: 2rem;
+  li a {
+  margin: 10px 0;
+ 
+}
+}
+#theButton {
+  display: none;
+}
+
+/* ------------------ Body Styling here!  ------------------*/
+.hero h1 {
+  font-size: 2rem;
+  color: white;
+
+}
+h2 {
+  color: white;
+  font-size: 1rem;
+}
+
+/* ------------------ Footer Styling here!  ------------------*/
+footer div {
+    display: grid;
+    grid-template-columns: auto auto;
+    align-items: center;
+}

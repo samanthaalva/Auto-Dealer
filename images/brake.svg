@@ -1,0 +1,13 @@
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
+    <circle cx="11" cy="11" r="9" stroke-width="1" stroke="#BCE7F2" fill="none"/>
+    <circle cx="11" cy="17" r="1" stroke-width="1" stroke="#BCE7F2" fill="none"/>
+    <rect x="10" y="4" width="2" height="10" stroke-width="1" stroke="#BCE7F2" fill="none"/>
+
+    <!-- Left arc following just outside the circle -->
+    <!-- This draws the left outer half of a circle centered at (11,11) with radius 11 -->
+    <path d="M7,1 A12,11 0 0 0 7,21" fill="none" stroke="#BCE7F2" stroke-width="1"/>
+
+    <!-- Right arc mirrored from left arc (symmetrical spacing) -->
+    <!-- Reflect x coordinates across center x=11; same radii and flags as left -->
+    <path d="M15,1 A12,11 0 0 1 15,21" fill="none" stroke="#BCE7F2" stroke-width="1"/>
+</svg>

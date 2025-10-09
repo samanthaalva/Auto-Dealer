@@ -1,0 +1,437 @@
+/* Prevent adjustments of font size after orientation changes in IE on Windows Phone and in iOS.  */
+html {
+  -webkit-text-size-adjust: 100%;
+  -ms-text-size-adjust: 100%;
+  font-family: "Lexend Peta", sans-serif;
+  background-color: black;
+}
+
+/*  Apply a natural box layout model to all elements  */
+* {
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+} // This section targets all elements.
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 2rem;
+  // background: linear-gradient(
+  //   90deg,
+  //   rgba(0, 0, 0, 1) 20%,
+  //   rgba(188, 231, 242, 1) 100%
+  // );
+  padding: 0.5rem $gutter 0.5rem $gutter;
+  margin: 0;
+  img {
+    padding: 0;
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+/* ------------------ Navigation Styling here!  ------------------*/
+#navWrapper {
+  ul.menuLinks {
+    list-style-type: none;
+    padding: 1rem 2rem;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: center;
+
+    li {
+      margin: 0;
+
+      a {
+        display: block;
+        padding: 0.6rem 1rem;
+        text-decoration: none;
+        color: white;
+      }
+    }
+    li.active a {
+      background-color: rgba(255, 255, 255, 0.2);
+    }
+    li a:hover {
+      text-decoration: underline 2px white;
+    }
+  }
+}
+// Menu Toggle code below
+
+#theButton::before {
+  content: "\2630";
+}
+#theButton.open::before {
+  content: "\2715";
+}
+
+//Style the button
+#theButton {
+  border: none;
+  background: none;
+  font-size: 2rem;
+  padding: 0;
+  width: 44px;
+  height: 44px;
+  position: absolute;
+  top: 0;
+  right: 0;
+  cursor: pointer;
+  color: white;
+}
+
+#theNav {
+  /* animate open/close by transitioning the list's max-height.
+     Grid rows don't animate to/from 'auto', so we use max-height on the ul. */
+  display: block;
+  ul {
+    overflow: hidden;
+    max-height: 0;
+    transition: max-height 0.45s ease-out;
+  }
+}
+
+/* When open, allow the UL to expand. Use a large enough max-height as a simple CSS-only solution.
+   For exact heights (no guesswork) set the max-height in JS to the list's scrollHeight. */
+#theNav.open ul {
+  max-height: 1000px;
+}
+
+/* ------------------ Image Styling here!  ------------------*/
+.hero {
+  //border: red dashed 1px;
+  position: relative;
+  overflow: hidden;
+
+  img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  h1 {
+    position: absolute;
+    margin: 0;
+    background: linear-gradient(
+      to top,
+      rgba(0, 0, 0, 0.05) 100%,
+      rgba(0, 0, 0, 0.67) 10%,
+      rgba(0, 0, 0, 1) 0%
+    );
+    bottom: 0;
+    width: 100%;
+    padding: 1rem;
+    text-align: center;
+    color: white;
+    font-size: 1.3rem;
+  }
+}
+
+/* ------------------ Body Styling here!  ------------------*/
+h2 {
+  text-align: center;
+  margin: 2rem 1rem 2rem;
+  font-size: 0.7rem;
+}
+
+div.allCards {
+  padding: 0 18px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 24px 18px;
+
+  section {
+    border: 2px solid #BCE7F2;
+    text-align: center;
+    margin: 2rem 0;
+    background-color: none;
+    padding: 1rem;
+    h2 {
+      color: white;
+      font-size: 1rem;
+      font-style: bold;
+    }
+    img {
+      width: 80px;
+      position: relative;
+    }
+    .card-icon svg {
+      width: 80px;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+    p {
+      color: white;
+    }
+    a {
+      display: block;
+      font-size: 1rem;
+      margin: .5rem;
+      padding: .5rem;
+      color: $sColor;
+      text-decoration: none;
+      border: $sColor solid 2px;
+      &:hover {
+        color:#f98858;
+        border: #f98858 solid 2px;
+      }
+    }
+  }
+  .allCards h2,
+  .allCards p,
+  .allCards a {
+    margin: 0;
+    padding: 1rem $gutter;
+  }
+}
+.oil-icon, .car-icon, .brakes-icon, .tires-icon {
+  padding-top: 3rem;
+}
+.oil p, .car p {
+  padding-top: 5rem;
+}
+
+/* ------------------ Animation Styling here!  ------------------*/
+
+.tires:hover img {
+  animation: myTires 1s 3;
+}
+.brakes:hover img {
+  animation: myBrakes 1s 3;
+}
+.car-icon:hover img {
+  animation: myCar 5s 3;
+}
+.oil:hover img {
+  animation: myOil 1s 1;
+}
+
+//Bouncing Animation for tire.svg
+@keyframes myTires {
+  0% {
+    bottom: 0px;
+    animation-timing-function: ease-out;
+  }
+  25% {
+    bottom: 15px;
+    animation-timing-function: ease-in;
+  }
+  50% {
+    bottom: 0px;
+    animation-timing-function: ease-out;
+  }
+  75% {
+    bottom: 7px;
+    animation-timing-function: ease-in;
+  }
+  100% {
+    bottom: 0px;
+    animation-timing-function: ease-out;
+  }
+}
+
+//Rolling Animation for brake.svg
+@keyframes myBrakes {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+//Color Animation for coolant.svg
+@keyframes myCar {
+  0% {
+    stroke: #bce7f2;
+  }
+  10% {
+    stroke: #d9f2bc;
+  }
+  20% {
+    stroke: #f8e799;
+  }
+  30% {
+    stroke: #ffc783;
+  }
+  40% {
+    stroke: #f98858;
+  }
+  50% {
+    stroke: #e15c2e;
+  }
+  60% {
+    stroke: #f98858;
+  }
+  70% {
+    stroke: #ffc783;
+  }
+  80% {
+    stroke: #f8e799;
+  }
+  90% {
+    stroke: #d9f2bc;
+  }
+  100% {
+    stroke: #bce7f2;
+  }
+}
+//Pulse Animation for oil.svg
+@keyframes myOil {
+  0% {
+    transform: scale(1);
+  }
+  25% {
+    transform: scale(1.5);
+  }
+  50% {
+    transform: scale(0.75);
+  }
+  75% {
+    transform: scale(1.25);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.car-icon,
+.oil-icon {
+  width: 6rem;
+  height: 6rem;
+  margin: 0 auto 0.5rem;
+  color: #bce7f2;
+  display: block;
+  align-items: center;
+}
+/* Ensure inline coolant SVG path picks up the container color and animates */
+.car-icon svg path {
+  fill: none; /*This makes sure I have my bases covered in case things aren't working right.*/
+  stroke-width: 25px;
+}
+.car-icon:hover svg path {
+  animation: myCar 5s 3;
+}
+
+/* Ensure inline oil SVG scales on hover */
+.oil-icon svg {
+  display: block;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.oil-icon:hover svg {
+  animation: myOil 1s 1;
+}//Animation styling ends.
+
+/* ------------------ Reviews Styling ------------------ */
+
+.reviewWrapper h2 {
+  color: white;
+  font-size: 1.5rem;
+}
+.myReviews {
+  max-width: 980px;
+  margin: 2rem auto;
+  padding: 0 18px;
+}
+.myReviews h2 {
+  color: white;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+#review {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+.review-card {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.06);
+  padding: 1rem;
+  border-radius: 8px;
+  min-height: 120px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.review-card h3 {
+  margin: 0 0 0.25rem 0;
+  font-size: 1rem;
+  color: $sColor;
+}
+.rating {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.star {
+  width: 16px;
+  height: auto;
+  display: inline-block;
+}
+.review-card p {
+  margin-top: auto;
+  color: white;
+  font-size: 0.95rem;
+  line-height: 1.3;
+}
+
+/* ------------------ Footer Styling here!  ------------------*/
+
+#footerWrapper {
+  background-color: $tColor;
+  color: $pColor;
+  border-top: #bce7f2 solid 2px;
+}
+
+footer {
+  color: white;
+  padding: 0.5rem $gutter;
+
+  section.contact {
+    p {
+      font-size: 1.2rem;
+      margin: 0.5rem;
+    }
+    ion-icon {
+      color: white;
+      padding-right: 5px;
+    }
+    a {
+      color: white;
+      text-decoration: none;
+    }
+  } //End of contact
+
+  section.social {
+    display: flex;
+    justify-content: center;
+    a {
+      display: block;
+      font-size: 2rem;
+      margin: 0.5rem;
+      padding: 0.5rem;
+      color: white;
+      &:hover {
+        background-color: $pColor;
+      }
+    } // a
+  } // End of social
+  section.location {
+    font-size: 1.5rem;
+  } // End of location
+
+  p.legal {
+    padding-top: 2rem;
+    justify-content: center;
+    margin: 0;
+    font-weight: $lightWeight;
+    text-align: center;
+  } // legal
+} // End of footer
